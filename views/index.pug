@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+html(lang="es")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        //- meta(name="viewport" content="width=device-width, initial-scale=1.0")
+        meta(http-equiv="X-UA-Compatible", content="ie=edge")
+        title Congreso Internacional de Ingenierias
+        link(rel="stylesheet", href="./css/index.css")
+        link(rel="stylesheet", href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous")
+    body
+
+        //- Navbar
+        nav
+            #btn-menu #[span.fas.fa-bars]
+            .logo
+                a(href="#")
+                    img(src="./svg/logo-nav-dark.svg", alt="logo")
+            ul.nav-items#mobile-menu
+                li #[a.homeScroll(href="index.html") Home]
+                li #[a.speakersScroll(href="#") Speakers]
+                li #[a.programScroll(href="#") Program]  
+                li.submenu Parallel Events
+                    ul
+                        li #[a.workshops-link(href="#") Workshops]
+                        li #[a(href="http://msc.itsm.edu.mx/sacs/index.html", target="_blamck", rel="noopener noreferrer") Symposium] 
+                        li #[a(href="./docs/carteles-investigacion.pdf",  target="_blank", rel="noopener noreferrer") Posters]
+                        li #[a(href="./docs/carteles-ponencia.pdf", target="_blank", rel="noopener noreferrer") Oral Presentations MSC] 
+                        li #[a(href="./docs/carteles-mii.pdf", target="_blank", rel="noopener noreferrer") Oral Presentations MII] 
+                li #[a.contactScroll(href="#") Contact]
+                li #[a(href="gallery.html", target="_blank", rel="noopener noreferrer") Past Editions]
+            .social-media
+                a(href="http://itsm.edu.mx/", target="_blank", rel="noopener noreferrer")
+                    img.logo-20(src="./img/25-ages.jpg", alt="20 años")
+                a(href="https://www.facebook.com/tecnologico.misantla", target="_blank", rel="noopener noreferrer") #[span.fab.fa-facebook-f]
+                a(href="https://www.youtube.com/channel/UCimuz9c4PjbBXCHLUhKiGJA", target="_blank", rel="noopener noreferrer") #[span.fab.fa-youtube]
+
+        //- Header 
+        header
+            .wrapper-header.animate.bounceIn
+                .logo-header
+                    img(src="./svg/logo-head.svg", alt="Background Header")
+                .slogan-website
+                    p "Connecting Education to Industry"
+                .date-indicator
+                    a(href="#") November 8-10th, 2018
+                .wrapper-video
+                    iframe(width="300" height="200" src="https://www.youtube.com/embed/ijzSdJZrd9o" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen)
+        
+        //- Time Left
+        section.time-left
+            h2 International Engineering Congress
+            img(src="./svg/separator-black.svg", alt="sepador")
+            .wrapper-time
+                .box-days
+                    p.value#value-days
+                    p.description Days
+                .box-hours
+                    p.value#value-hours
+                    p.description Hours
+                .box-minutes
+                    p.value#value-minutes
+                    p.description Minutes
+                .box-minutes
+                    p.value#value-seconds
+                    p.description Seconds
+            .wrapper-btn-register
+                a(href="https://docs.google.com/forms/d/e/1FAIpQLSfdCJgJRhyPi_HEMNL25EXSBqD7UlOX2MhD2JYQwwHT8yug6Q/viewform").btn-register Register Now
+
+        //- About Us
+        section.about-us
+            .wrapper-head
+                h3 Technology, Science and Engineering
+                .button-group
+                    a.btn-video(href="https://youtu.be/ijzSdJZrd9o", target="_blank") Promo Video
+                    a.btn-gallery(href="./gallery.html", target="_blank") Gallery
+            .wrapper-description
+                p Intelligent Communications. Big data. Additive Manufacturing. Information Technology. Simulation. Internet of Things. Industrial Biotechnology. Business. Entrepreneurship. Artificial Intelligence. Robotics. Cloud Computing. Construction Materials. Energy. Metrology. Supply Chain Planning.
+
+        //- Speakers
+        section.speakers
+            h2 Speakers
+            .container
+                .wrapper-speaker
+                    img.photo-speaker(src="./img/speakers/speaker_gaytan.png", alt="Photo Speaker")
+                    h4.head-speaker Dr. José Alberto Gaytán García
+                    p.short-description #[strong "The Five Industrial Revolution and Mexico?"]
+                        span #[br] Director del ITSM
+                    .wrapper-social
+                        a.btn-curriculum(href="./docs/abstract/Jose-Gaytan.pdf", target="_blank", rel="noopener noreferrer") Abstract
+                .wrapper-speaker
+                    img.photo-speaker(src="./img/speakers/yesica.jpg", alt="Photo Speaker")
+                    h4.head-speaker Dra. Yesica Imelda Saavedra
+                    p.short-description #[strong "Importancia de Estudiar un Posgrado"] #[br]Secretaria Académica del Tecnológico Nacional de México #[br] Université de Versailles, Francia
+                    .wrapper-social
+                        a.btn-curriculum(href="#") Abstract
+                .wrapper-speaker
+                    img.photo-speaker(src="./img/speakers/ruben.png", alt="Photo Speaker")
+                    h4.head-speaker Dr. Rubén Posada Gómez
+                    p.short-description #[strong "La Innovación en la Ingeniería"] #[br]Director de Investigación y Posgrado del Tecnólogico Nacional México #[br] Institut National Politechnique de la Lorraine, Francia
+                    .wrapper-social
+                        a.btn-curriculum(href="./docs/abstract/Ruben-Posadas.pdf") Abstract 
+                .wrapper-speaker
+                    img.photo-speaker(src="./img/speakers/jorge_torres.jpg", alt="Photo Speaker")
+                    h4.head-speaker Dr. Jorge Torres
+                    p.short-descriptionLA #[strong "La Metrología en la Cuarta Revolución Industrial"] 
+                        span #[br]Director del Centro Nacional de Metrología #[br] Imperial College London, UK
+                    .wrapper-social
+                        a.btn-curriculum(href="/docs/abstract/jorge-torres.pdf") Abstract
+                .wrapper-speaker
+                    img.photo-speaker(src="./img/speakers/jose_miguel.jpg", alt="Photo Speaker")
+                    h4.head-speaker Dr. José Miguel Montoya Rodríguez
+                    p.short-description #[strong “Estudios para el Problema de Inundaciones en Zonas Costeras por la Acción de Fenómenos Hidrometeorológicos Extremos” ] #[br]Instituto Mexicano del Transporte #[br] Universidad Politécnica de Madrid
+                    .wrapper-social
+                        a.btn-curriculum(href="/docs/abstract/montoya.pdf") Abstract
+                .wrapper-speaker
+                    img.photo-speaker(src="./img/speakers/andres.png", alt="Photo Speaker")
+                    h4.head-speaker Andrés Chitiva Espinosa
+                    p.short-description #[strong "Sé parte del Proceso y no del Resultado"] #[br] Ex - Futbolista Profesional #[br] Club de Futbol Pachuca, A.C.
+                    .wrapper-social
+                        a.btn-curriculum(href="./docs/abstract/chitiva.pdf", target="_blank", rel="noopener noreferrer") Abstract
+                .wrapper-speaker
+                    img.photo-speaker(src="./img/speakers/israel.jpg", alt="Photo Speaker")
+                    h4.head-speaker Dr. Israel Reyes Gómez
+                    p.short-description #[strong "Economía del Conocimiento"] #[br] Harvard University 
+                    .wrapper-social
+                        a.btn-curriculum(href="./docs/abstract/israel-reyes.pdf", target="_blank", rel="noopener noreferrer") Abstract
+                .wrapper-speaker
+                    img.photo-speaker(src="./img/speakers/ivan_carrillo.jpg", alt="Photo Speaker")
+                    h4.head-speaker Iván Carrillo
+                    p.short-description #[strong "Creativity and Storytelling for Innovation"] #[br]History Channel
+                    .wrapper-social
+                        a.btn-curriculum(href="./docs/abstract/ivan-carrillo.pdf", target="_blank", rel="noopener noreferrer") Abstract
+
+        //- Sponsors
+        section.sponsors
+            h2 Guest Institutions
+            img(src="./svg/separator-black.svg", alt="Separador")
+            .grid-sponsors
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/sep.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/tec-mexico-gray.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/sev.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/det.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/tec-misantla-gray.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/cenam.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/harvard.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/imt.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/unam.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/history.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/pachuca.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/politecnico.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/guadalajara.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/veracruz.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/panamericano.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/picardie.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/autonoma.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/martinez.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/molina.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/apizaco.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/cfe.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/diga.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/cuba.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/upae.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/sedecop.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/fcq.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/itd.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/tuxta.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/valle.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/atlixco.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/huichapan.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/irapuato.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/puuebla.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/perote.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/colonias.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/teziutlan.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/pemex.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/imp.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/tamaulipasu.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/impulsa.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/ecologia.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/anafi.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/colver.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/mac.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/ccgi.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/termo.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/tiyat1.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/cuautitlan.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/puebla.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/veracruzana.jpg", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/orizaba.png", alt="Logo Sponsor")
+                div.wrapper-img
+                    img.sponsor-logo(src="./img/matorre.jpg", alt="Logo Sponsor")
+        
+
+
+        //- Sentence
+        section.sentence.programs-general
+            h2 Program
+            .date-indicator
+                a(href="./docs/programa-general.pdf" download="congreso-2018.pdf") Download
+
+        section.programs
+            .swiper-container.slide-programs
+                .swiper-wrapper
+                    .swiper-slide
+                        a(href="./docs/talleres/tic.pdf")
+                            img(src="./img/careers/tics.png", alt="tics")
+                        p Information and Communications Technology Engineering
+                        a.btn-download-program(href="./docs/talleres/tic.pdf" download="tics.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/petrolera.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/petroleum.png", alt="petroleum")
+                        p Petroleum Engineering
+                        a.btn-download-program(href="./docs/talleres/petrolera.pdf" download="petrolera.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/ambiental.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/environmental.png", alt="environmental")
+                        p Enviromental Engineering
+                        a.btn-download-program(href="./docs/talleres/ambiental.pdf" download="ambiental.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/igees.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/management.png", alt="management")
+                        p Business Management Engineering
+                        a.btn-download-program(href="./docs/talleres/igees.pdf" download="gestion.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/bioquimica.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/chemistry.png", alt="chemistry")
+                        p Biochemistry Engineering
+                        a.btn-download-program(href="./docs/talleres/bioquimica.pdf" download="bioquimica.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/civil.pdf")
+                            img(src="./img/careers/civil.png", alt="civil")
+                        p Civil Engineering
+                        a.btn-download-program(href="./docs/talleres/civil.pdf" download="civil.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/electro.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/electromechanical.png", alt="electromechanical")
+                        p Electromechanical Engineering
+                        a.btn-download-program(href="./docs/talleres/electro.pdf" download="electro.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/sistemas-computacionales.pdf", target="_blank",rel="noopener noreferrer")
+                            img(src="./img/careers/systems.png", alt="systems")
+                        p Compute Systems Engineering
+                        a.btn-download-program(href="./docs/talleres/sistemas-computacionales.pdf" download="sistemas-computacionales.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/industrial.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/industry.png", alt="industry")
+                        p Industrial Engineering
+                        a.btn-download-program(href="./docs/talleres/industrial.pdf" download="industrial.pdf") Download program
+                .swiper-pagination.pagination-programs
+            h3.weekend-program-title Weekend Program
+            .swiper-container.slide-programs.slider-weekend
+                .swiper-wrapper
+                    .swiper-slide
+                        a(href="./docs/talleres/ige.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/management.png", alt="management")
+                        p Business Management Engineering
+                        a.btn-download-program(href="./docs/talleres/ige.pdf" download="ige.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/isc_abierto.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/systems.png", alt="systems")
+                        p Compute Systems Engineering
+                        a.btn-download-program(href="./docs/talleres/isc_abierto.pdf" download="isc_abierto.pdf") Download program
+                    .swiper-slide
+                        a(href="./docs/talleres/industrial_abierto.pdf", target="_blank", rel="noopener noreferrer")
+                            img(src="./img/careers/industry.png", alt="industry")
+                        p Industrial Engineering
+                        a.btn-download-program(href="./docs/talleres/industrial_abierto.pdf" download="isc_abierto.pdf") Download program
+                .swiper-pagination.pagination-programs
+            h3.title-workshops Workshops
+                .wrapper-workshops
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Educación Integral
+                            h4 Dr. Genaro Carbajal Aguilar
+                            p.cargo Instituto Politécnico Nacional
+                            p.time domingo 28 y lunes 29 de octubre #[br] Domingo 9:00 – 13:00 #[br] Lunes16:00-19:00
+
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Redacción de Artículos Científicos
+                            h4 Dr. José Jesús Ibarra Montalvo
+                            p.cargo Doctorado en Ciencias de los Materiales, con especialidad en Tribología
+                            p.time Jueves 8  y Viernes 9 de noviembre #[br] Jueves 16:00-19:00 #[br] Viernes 16:00-19:00
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 La teoría lineal del oleaje y su aplicación en la ingeniería de puertos y costas
+                            h4 Dr. José Miguel Montoya Rodríguez
+                            p.cargo Instituto Mexicano del Transporte
+                            p.time Jueves 8 de noviembre #[br] Jueves 15:30 -17:00
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Los procesos costeros y las corrientes litorales 
+                            h4 Dr. José Miguel Montoya Rodríguez
+                            p.cargo Instituto Mexicano del Transporte
+                            p.time Jueves 8 de noviembre #[br] Jueves 17:00 -18:30
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Factibilidad Financiera de Proyectos
+                            h4 Mtro. Ángel David Cortés Pérez
+                            p.cargo Instituto Tecnológico de Veracruz
+                            p.time Miércoles 7 , jueves 8 y viernes 9 de noviembre 2018 #[br] Miércoles 11:00 a !4:00 y 16:00 a 20:00 #[br] Jueves 16:00 a 20:00 #[br] Viernes 16:00 a 20:00
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Metrología
+                            h4 Dr. Jorge Torres Guzmán
+                            p.cargo Centro Nacional de Metrología London Imperial College
+                            p.time Jueves 8 y Viernes 9 de noviembre #[br] Jueves 16:00-20:00 #[br] Viernes 16:00-20:00
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Audición Robótica
+                            h4 Dr. Caleb Rascon Estebane
+                            p.cargo Universidad Autónoma de México
+                            p.time Miércoles 7 de noviembre 2018 #[br] Vespertino
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Reconocimiento de Patrones
+                            h4 Dra. María Victoria Carreras Cruz
+                            p.cargo Universidad Panamericana
+                            p.time Miércoles 7 de noviembre 2018 #[br] Vespertino
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 LabVIEW Basic
+                            h4 Dr. David Lara Alabazares
+                            p.cargo Universidad de Picardie Jules Verne, Francia
+                            p.time 29, 30, 31 de octubre y 5-6 de noviembre #[br] 9:00 a 13:00 hrs
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Visoría
+                            h4 Andrés Chitiva Espinosa
+                            p.cargo Jugador Profesional
+                            p.time Viernes 9 de Noviembre #[br] A partir de las 16hrs
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Manufactura en impresión 3D
+                            h4 Mtro. Felipe Vega Martínez
+                            p.cargo Maestro en Sistemas de Manufactura - Universidad Autónoma de Guadalajara
+                            p.time 9 noviembre #[br] Viernes 15:30 a 17:00
+                    a(href="#", target="_blank", rel="noopener noreferrer")
+                        div
+                            h3 Simulación de Negocios
+                            h4 Arq. Cesar Rafael Guzmán Arias
+                            p.cargo Instituto Tecnológico Superior de Zapopan
+                            p.time Miercoles 07 de Noviembre y Viernes 09 de Noviembre #[br] Miercoles y Viernes 16:00 a 19:00
+
+        //- Contact Us
+
+        //- Sentence
+        section.sentence.programs-general.contact-us-section
+            //- background-contact-us.jpg
+            h2 Contact
+            p  Phone Number: 01 (235) 323 1545 #[br] E-mail: congresointernacional@itsm.edu.mx #[br] Address: Km. 1.8 Carretera a Loma del Cojolite C.P. 93821 Misantla, Veracruz, México.
+
+        section.contact-us
+            iframe.google-maps-background(src="https://snazzymaps.com/embed/98516")
+
+        //- Footer
+        footer.footer
+            p This website was developed by Fernández Rodríguez Luis Noel | Vázquez Aquino Maria Areli | Ing. José Luis Fernández | Information and Communications Technology Engineering Department | TicsMisantla | © Copyright All Rigth Reserved, 2018. 
+
+        //- script(src="./js/scroll-nav.js")
+        script(src="./js/mobile-navbar.js")
+        script(src="./js/swiper.min.js")
+        script(src="./js/slider-venue.js")
+        script(src="./js/slider-programs.js")
+        script(src="./js/slider-weekend.js")
+        script(src="https://code.jquery.com/jquery-3.3.1.min.js")
+        script(src="./js/scroll.js")
+        script(src="./js/timer.js")
+        script(src="./js/swiper.min.js")
+        script(src="./js/header-slider.js")
